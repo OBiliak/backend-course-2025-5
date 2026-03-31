@@ -21,7 +21,7 @@ async function initCache() {
 }
 
 const server = http.createServer(async (req, res) => {
-    const statusCode = req.url.slice(1);
+    const statusCode = req.url.slice(1); 
     const cacheFilePath = path.join(options.cache, `${statusCode}.jpg`);
 
     try {
